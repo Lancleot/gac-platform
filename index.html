@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>宙斯盾反作弊 — 守护公平竞技</title>
+<meta content="宙斯盾反作弊 — 专注陪玩诚信检测与设备审查，让每一位陪玩都经得起检验。" name="description"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230071e3'/><text x='16' y='22' text-anchor='middle' fill='white' font-size='18' font-weight='700'>盾</text></svg>"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0071e3"/><text x="16" y="22" text-anchor="middle" fill="white" font-size="16" font-weight="700">盾</text></svg>
+      宙斯盾<span>反作弊</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">首页</a>
+      <a href="about.html">关于</a>
+      <a href="services.html">服务</a>
+      <a href="query.html">查询</a>
+      <a href="contact.html">联系</a>
+    </div>
+    <div class="nav-actions">
+      <a href="admin/login.html" class="btn btn-outline btn-sm" style="margin-right:8px">管理后台</a>
+      <button class="btn btn-primary btn-sm" onclick="openBookingModal()">预约检测</button>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="菜单">
+        <svg width="20" height="20" viewBox="0 0 20 20"><rect y="2" width="20" height="1.5" rx=".75" fill="currentColor"/><rect y="9" width="20" height="1.5" rx=".75" fill="currentColor"/><rect y="16" width="20" height="1.5" rx=".75" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">首页</a><a href="about.html">关于</a><a href="services.html">服务</a><a href="query.html">查询</a><a href="contact.html">联系</a>
+  <a href="admin/login.html">管理后台</a>
+  <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px" onclick="toggleMobileMenu();openBookingModal()">预约检测</button>
+</div>
+
+<!-- ===== Hero ===== -->
+<section class="hero-dark" id="hero">
+  <div class="hero-bg-dots"></div>
+  <span class="vertical-deco left" id="heroDecoL">ANTI-CHEAT SYSTEM</span>
+  <span class="vertical-deco right" id="heroDecoR">FAIR PLAY GUARDIAN</span>
+  <div class="hero-inner">
+    <div class="hero-left" id="heroText">
+      <div class="proj-bar" id="projGrid">
+        <button class="proj-btn active" data-proj="gac" onclick="switchProject(this)">电脑查验</button>
+        <button class="proj-btn" data-proj="optimize" onclick="switchProject(this)">电脑优化</button>
+        <button class="proj-btn" data-proj="club-order" onclick="switchProject(this)">店铺报单</button>
+        <button class="proj-btn" data-proj="club-game" onclick="switchProject(this)">店铺游戏</button>
+      </div>
+      <div class="hero-tag"><span class="tag-dot"></span>专业反作弊服务</div>
+      <h1>让每一局都<br/><span class="accent">经得起检验</span></h1>
+      <p>面向陪玩店与电竞俱乐部的远程查挂服务——专人远程连接设备，逐项排查作弊痕迹，出具可追溯的检测报告。</p>
+      <div class="hero-btns">
+        <button class="btn btn-primary" onclick="openBookingModal()">预约检测</button>
+        <a class="btn btn-outline-light" href="query.html">结果查询</a>
+      </div>
+    </div>
+    <div class="hero-visual" id="heroVisual">
+      <div class="hero-glow"></div>
+      <div class="cert-card">
+        <div class="cert-shine"></div>
+        <div class="cert-header">
+          <div class="cert-title">宙斯盾反作弊检测报告</div>
+          <div class="cert-subtitle">AEGIS Anti-Cheat Inspection Certificate</div>
+        </div>
+        <div class="cert-result">✓ 未检出作弊痕迹</div>
+        <div class="cert-body">
+          <div class="cert-row"><span class="cert-label">昵称</span><span class="cert-val">宙斯盾用户</span></div>
+          <div class="cert-row"><span class="cert-label">微信号</span><span class="cert-val">AEGIS_ANTICHEAT</span></div>
+          <div class="cert-row"><span class="cert-label">检测游戏</span><span class="cert-val">三角洲行动</span></div>
+          <div class="cert-row"><span class="cert-label">检测时间</span><span class="cert-val">2025-10-01 10:00</span></div>
+          <div class="cert-divider"></div>
+          <div class="cert-row"><span class="cert-label">操作系统</span><span class="cert-val">Windows 11 Pro 24H2</span></div>
+          <div class="cert-row"><span class="cert-label">CPU</span><span class="cert-val">i7-13700K</span></div>
+          <div class="cert-row"><span class="cert-label">GPU</span><span class="cert-val">RTX 4070 Ti Super</span></div>
+          <div class="cert-row"><span class="cert-label">主板</span><span class="cert-val">ASUS ROG STRIX Z790-A</span></div>
+        </div>
+        <div class="cert-footer">
+          <div class="cert-id">NO. AEGISDEMO00001</div>
+          <div class="cert-seal">
+            <svg height="48" viewBox="0 0 100 100" width="48">
+              <circle cx="50" cy="50" fill="none" opacity=".75" r="46" stroke="#0071e3" stroke-width="3"/>
+              <circle cx="50" cy="50" fill="none" opacity=".4" r="38" stroke="#0071e3" stroke-width="1"/>
+              <text fill="#0071e3" font-size="11" font-weight="700" opacity=".8" text-anchor="middle" x="50" y="36">宙斯盾</text>
+              <text fill="#0071e3" font-size="14" font-weight="700" opacity=".85" text-anchor="middle" x="50" y="52">认证</text>
+              <text fill="#0071e3" font-size="7" opacity=".6" text-anchor="middle" x="50" y="66">CERTIFIED</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section class="section section-light" id="services">
+  <div class="section-header fade-up">
+    <span class="section-num">01</span><div class="tag">服务概览</div>
+    <h2>选择适合你的<span class="accent">检测方案</span></h2>
+    <p>根据场景和需求，灵活选择</p>
+  </div>
+  <div class="service-cards">
+    <div class="service-card fade-up"><div class="service-card-icon blue">⚡</div><h3>基础查挂</h3><p>核心检测流程，覆盖常见外挂特征扫描与进程分析</p><div class="price">¥199<span>/次</span></div><ul class="features"><li>✓ 进程与驱动扫描</li><li>✓ 外挂特征库匹配</li><li>✓ 基础检测报告</li><li>✓ 24小时内完成</li></ul><a href="services.html" class="btn btn-outline btn-sm" style="margin-top:12px;width:100%;justify-content:center">了解详情</a></div>
+    <div class="service-card fade-up"><div class="service-card-icon green">🛡️</div><h3>深度查挂</h3><p>全面系统审查，包含硬件指纹与历史行为深度分析</p><div class="price">¥399<span>/次</span></div><ul class="features"><li>✓ 基础查挂全部内容</li><li>✓ 硬件指纹采集</li><li>✓ 系统日志分析</li><li>✓ 录屏存证+详细报告</li></ul><a href="services.html" class="btn btn-primary btn-sm" style="margin-top:12px;width:100%;justify-content:center">推荐方案</a></div>
+    <div class="service-card fade-up"><div class="service-card-icon purple">👑</div><h3>俱乐部套餐</h3><p>为电竞俱乐部定制，批量检测+专属管理后台</p><div class="price">¥999<span>/月起</span></div><ul class="features"><li>✓ 无限次检测</li><li>✓ 专属管理后台</li><li>✓ 队员档案管理</li><li>✓ 优先检测通道</li></ul><a href="services.html" class="btn btn-outline btn-sm" style="margin-top:12px;width:100%;justify-content:center">了解详情</a></div>
+    <div class="service-card fade-up"><div class="service-card-icon orange">🔧</div><h3>电脑优化</h3><p>系统性能优化，让设备以最佳状态运行游戏</p><div class="price">¥99<span>/次</span></div><ul class="features"><li>✓ 系统垃圾清理</li><li>✓ 启动项精简化</li><li>✓ 电源策略调优</li><li>✓ 游戏模式配置</li></ul><a href="services.html" class="btn btn-outline btn-sm" style="margin-top:12px;width:100%;justify-content:center">了解详情</a></div>
+  </div>
+</section>
+
+<!-- ===== Why Us ===== -->
+<section class="section section-dark" id="whyus">
+  <div class="section-header fade-up">
+    <span class="section-num">02</span><div class="tag">为什么选我们</div>
+    <h2>不只是查挂，<span class="accent">更是信任基建</span></h2>
+    <p>我们和普通检测的区别</p>
+  </div>
+  <div class="compare-grid">
+    <div class="compare-card compare-bad fade-left">
+      <div class="compare-title">✕ 同行查挂</div>
+      <ul><li>工具陈旧，多为几年前的开源方案</li><li>代码公开，外挂作者早已针对性绕过</li><li>缺乏底层知识，只会跑工具看结果</li><li>查不深、判不准，容易漏检误判</li></ul>
+    </div>
+    <div class="compare-vs zoom-in">VS</div>
+    <div class="compare-card compare-good fade-right">
+      <div class="compare-title">✓ 宙斯盾反作弊</div>
+      <ul><li>远程实机检测，全程录屏存证</li><li>私有检测方案，外挂无法预判</li><li>专人逐项排查，人工+工具双重验证</li><li>结构化报告，可追溯可查验</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== About ===== -->
+<section class="section" id="about">
+  <div class="section-header fade-up">
+    <span class="section-num">03</span><div class="tag">关于我们</div>
+    <h2>宙斯盾<span class="accent">反作弊</span></h2>
+  </div>
+  <div class="about-text fade-up">
+    <p>陪玩行业发展很快，但信任问题一直没有好的解法。部分陪玩借助外挂获取不正当优势，既损害消费者体验，也让凭真实实力接单的人蒙受不白之冤。宙斯盾反作弊做的事情很简单：通过远程连接被检设备，按标准化流程逐项排查作弊痕迹，最终出具可追溯的检测报告。我们不做主观判断，只呈现技术事实。我们相信，真正的公平不靠口头承诺，而是靠可验证的技术手段来实现。</p>
+  </div>
+</section>
+
+<!-- ===== Stats ===== -->
+<section class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item fade-up"><div class="stat-num" data-target="50000" data-suffix="+">0</div><div class="stat-label">累计检测次数</div></div>
+    <div class="stat-sep"></div>
+    <div class="stat-item fade-up"><div class="stat-num" data-target="98" data-suffix="%">0</div><div class="stat-label">客户满意度</div></div>
+    <div class="stat-sep"></div>
+    <div class="stat-item fade-up"><div class="stat-num" data-target="300" data-suffix="+">0</div><div class="stat-label">合作俱乐部</div></div>
+    <div class="stat-sep"></div>
+    <div class="stat-item fade-up"><div class="stat-num" data-target="99" data-suffix="%">0</div><div class="stat-label">检测准确率</div></div>
+    <div class="stat-sep"></div>
+    <div class="stat-item fade-up"><div class="stat-num" data-target="30" data-suffix="min">0</div><div class="stat-label">平均检测时长</div></div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col"><h4>服务</h4><a href="services.html">基础查挂</a><a href="services.html">深度查挂</a><a href="services.html">俱乐部套餐</a><a href="services.html">电脑优化</a></div>
+    <div class="footer-col"><h4>支持</h4><a href="query.html">结果查询</a><a href="about.html">关于我们</a><a href="contact.html">联系我们</a></div>
+    <div class="footer-col"><h4>宙斯盾反作弊</h4><a href="about.html">品牌故事</a><a href="contact.html">商务合作</a></div>
+    <div class="footer-col"><h4>联系方式</h4><p style="font-size:13px;color:#86868b;margin-bottom:4px">微信：AEGIS_Official</p><p style="font-size:13px;color:#86868b">邮箱：support@aegis.com</p></div>
+  </div>
+  <div class="footer-bottom"><p>Copyright © 2026 宙斯盾反作弊. All rights reserved.</p></div>
+</footer>
+
+<!-- ===== Booking Modal ===== -->
+<div class="booking-overlay" id="bookingOverlay" onclick="if(event.target===this)closeBookingModal()">
+  <div class="booking-modal">
+    <div class="bk-header"><h2>预约检测</h2><button class="bk-close" onclick="closeBookingModal()">✕</button></div>
+    <div class="bk-body">
+      <div class="bk-main" id="bkMain">
+        <div class="bk-steps" id="bkSteps">
+          <div class="step-dot active" data-step="0">1</div><div class="step-line" data-line="0"></div>
+          <div class="step-dot" data-step="1">2</div><div class="step-line" data-line="1"></div>
+          <div class="step-dot" data-step="2">3</div><div class="step-line" data-line="2"></div>
+          <div class="step-dot" data-step="3">✓</div>
+        </div>
+        <!-- Panel 0: Info -->
+        <div class="bk-panel active" data-panel="0" id="panel0">
+          <div class="card-title">预约信息</div>
+          <div class="field"><label>你的称呼</label><input type="text" id="nickname" placeholder="请输入你的称呼"/></div>
+          <div class="field"><label>微信账号<span class="req">*</span></label><input type="text" id="wechatId" placeholder="请输入微信账号" oninput="validateStep1()"/></div>
+          <div class="field"><label>联系方式</label><input type="text" id="contactInfo" placeholder="请输入手机号"/></div>
+          <div class="field"><label>所属俱乐部<span class="req">*</span></label>
+            <div class="dropdown-wrap">
+              <input type="text" id="clubSearchInput" placeholder="输入俱乐部名称搜索..." oninput="filterClubs()" onfocus="showClubDropdown()"/>
+              <input type="hidden" id="clubId"/>
+              <div class="dropdown-menu" id="clubDropdown"></div>
+            </div>
+          </div>
+          <div class="field"><label>服务类型<span class="req">*</span></label>
+            <div class="dropdown-wrap" id="svcSearchWrap">
+              <div style="padding:11px 14px;border-radius:12px;border:1px solid rgba(0,0,0,.1);font-size:14px;cursor:pointer;display:flex;justify-content:space-between" id="svcTrigger" onclick="toggleSvcDropdown()">请选择服务类型 <span style="color:#86868b">▾</span></div>
+              <div class="dropdown-menu" id="svcDropdown">
+                <div class="dropdown-item" onclick="selectService('basic','基础查挂 - ¥199')">基础查挂 - ¥199</div>
+                <div class="dropdown-item" onclick="selectService('deep','深度查挂 - ¥399')">深度查挂 - ¥399</div>
+                <div class="dropdown-item" onclick="selectService('club','俱乐部套餐 - ¥999/月')">俱乐部套餐 - ¥999/月</div>
+                <div class="dropdown-item" onclick="selectService('optimize','电脑优化 - ¥99')">电脑优化 - ¥99</div>
+              </div>
+            </div>
+          </div>
+          <div class="field"><label>预约时段<span class="req">*</span></label>
+            <input type="hidden" id="bookingTime"/>
+            <div class="ts-days" id="tsDays"></div>
+            <div class="ts-grid" id="tsGrid"></div>
+          </div>
+          <div class="btn-row"><button class="btn btn-primary" id="btn1next" disabled onclick="goStep(1)">下一步</button></div>
+        </div>
+        <!-- Panel 1: Upload -->
+        <div class="bk-panel" data-panel="1" id="panel1">
+          <div class="card-title">上传主机图片</div>
+          <div class="upload-tabs"><button class="upload-tab active" onclick="switchUploadMode('pc',this)">电脑上传</button><button class="upload-tab" onclick="switchUploadMode('phone',this)">手机扫码上传</button></div>
+          <div class="upload-mode visible" id="uploadModePc">
+            <div class="upload-grid">
+              <div class="upload-box" id="uploadBox0" onclick="document.getElementById('fileInput0').click()"><div class="icon">📷</div><div class="label">主机背板图</div><input type="file" id="fileInput0" accept="image/*" onchange="handleUpload(0,this)"/><button class="remove-btn" onclick="event.stopPropagation();removeImage(0)">✕</button><button class="manage-btn" onclick="event.stopPropagation();openImageManager(0)">管</button></div>
+              <div class="upload-box" id="uploadBox1" onclick="document.getElementById('fileInput1').click()"><div class="icon">📷</div><div class="label">主机接口图</div><input type="file" id="fileInput1" accept="image/*" onchange="handleUpload(1,this)"/><button class="remove-btn" onclick="event.stopPropagation();removeImage(1)">✕</button><button class="manage-btn" onclick="event.stopPropagation();openImageManager(1)">管</button></div>
+              <div class="upload-box" id="uploadBox2" onclick="document.getElementById('fileInput2').click()"><div class="icon">📷</div><div class="label">主机内部硬件图</div><input type="file" id="fileInput2" accept="image/*" onchange="handleUpload(2,this)"/><button class="remove-btn" onclick="event.stopPropagation();removeImage(2)">✕</button><button class="manage-btn" onclick="event.stopPropagation();openImageManager(2)">管</button></div>
+              <div class="upload-box" id="uploadBox3" onclick="document.getElementById('fileInput3').click()"><div class="icon">📷</div><div class="label">主机内部硬件图②</div><input type="file" id="fileInput3" accept="image/*" onchange="handleUpload(3,this)"/><button class="remove-btn" onclick="event.stopPropagation();removeImage(3)">✕</button><button class="manage-btn" onclick="event.stopPropagation();openImageManager(3)">管</button></div>
+            </div>
+          </div>
+          <div class="upload-mode hidden" id="uploadModePhone">
+            <div class="qr-scan-area"><div class="qr-code-box" id="qrCodeBox"></div><div class="qr-scan-hint">请用手机扫码，打开上传页面。会话有效期 1 小时。</div><button class="btn btn-outline btn-sm" onclick="refreshQRSession()">刷新二维码</button></div>
+          </div>
+          <div class="btn-row"><button class="btn btn-secondary" onclick="goStep(0)">上一步</button><button class="btn btn-primary" id="btn2next" disabled onclick="goStep(2)">下一步</button></div>
+        </div>
+        <!-- Panel 2: Payment -->
+        <div class="bk-panel" data-panel="2" id="panel2">
+          <div class="card-title">支付检测费用</div>
+          <div class="amount" id="payAmountText">检测费用计算中...</div>
+          <div class="pay-methods">
+            <div class="pay-card coming-soon"><div class="pay-icon">💚</div><div><div class="pay-name">微信支付</div><div class="pay-desc">敬请期待</div></div></div>
+            <div class="pay-card coming-soon"><div class="pay-icon">💙</div><div><div class="pay-name">支付宝</div><div class="pay-desc">敬请期待</div></div></div>
+            <div class="pay-card selected" onclick="selectPayMethod(this)"><div class="pay-icon">🔑</div><div><div class="pay-name">支付码</div><div class="pay-desc">输入 16 位支付码并验证</div></div></div>
+          </div>
+          <div class="field"><label>支付码<span class="req">*</span></label><input type="text" id="payCode" placeholder="请输入 16 位支付码" maxlength="16"/></div>
+          <div class="btn-row"><button class="btn btn-secondary" onclick="goStep(1)">上一步</button><button class="btn btn-primary" id="btn3next" disabled onclick="goStep(3)">下一步</button></div>
+        </div>
+        <!-- Panel 3: Confirm -->
+        <div class="bk-panel" data-panel="3" id="panel3">
+          <div class="card-title">确认预约信息</div>
+          <div id="summaryContent"></div>
+          <div class="btn-row"><button class="btn btn-secondary" onclick="goStep(2)">上一步</button><button class="btn btn-primary" onclick="submitBooking()">确认提交预约</button></div>
+          <div class="success-overlay" id="successOverlay">
+            <div class="checkmark-circle"><svg viewBox="0 0 80 80"><circle class="circle" cx="40" cy="40" r="38"/><polyline class="check" points="24,42 35,53 56,30"/></svg></div>
+            <div class="success-text">预约成功</div>
+            <div class="success-code-wrap"><div class="success-code-main">你的防伪订单码：<span id="successOrderCode">----</span></div><div class="success-code-note">请妥善保存此码，用于后续查询检测结果</div></div>
+            <button class="btn btn-primary" onclick="closeBookingModal()" style="margin-top:8px">关闭</button>
+          </div>
+        </div>
+      </div>
+      <div class="bk-sidebar" id="bkSidebar">
+        <h4>预约预览</h4>
+        <div class="pv-item"><span class="pv-lbl">昵称</span><span class="pv-val empty" id="pvNick">未填写</span></div>
+        <div class="pv-item"><span class="pv-lbl">微信账号</span><span class="pv-val empty" id="pvWechat">未填写</span></div>
+        <div class="pv-item"><span class="pv-lbl">联系方式</span><span class="pv-val empty" id="pvContact">未填写</span></div>
+        <div class="pv-item"><span class="pv-lbl">俱乐部</span><span class="pv-val empty" id="pvClub">未选择</span></div>
+        <div class="pv-item"><span class="pv-lbl">服务类型</span><span class="pv-val empty" id="pvSvc">未选择</span></div>
+        <div class="pv-item"><span class="pv-lbl">预约时段</span><span class="pv-val empty" id="pvTime">未选择</span></div>
+        <h4 style="margin-top:20px">主机图片</h4>
+        <div class="pv-imgs"><div class="pv-img" id="pvImg0"><div class="pv-ph">背板图</div></div><div class="pv-img" id="pvImg1"><div class="pv-ph">接口图</div></div><div class="pv-img" id="pvImg2"><div class="pv-ph">硬件图</div></div><div class="pv-img" id="pvImg3"><div class="pv-ph">硬件图②</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Image Manager Modal ===== -->
+<div class="img-manager-overlay" id="imgManagerOverlay" onclick="if(event.target===this)closeImageManager()">
+  <div class="img-manager" id="imgManagerContent"></div>
+</div>
+
+<!-- ===== Toast ===== -->
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

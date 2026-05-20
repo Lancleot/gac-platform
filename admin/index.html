@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>管理仪表盘 — 宙斯盾反作弊</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230071e3'/><text x='16' y='22' text-anchor='middle' fill='white' font-size='18' font-weight='700'>盾</text></svg>"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<link rel="stylesheet" href="../css/admin.css"/>
+</head>
+<body>
+<div class="admin-layout">
+  <!-- Sidebar -->
+  <aside class="admin-sidebar" id="adminSidebar">
+    <div class="admin-sidebar-header">
+      <svg viewBox="0 0 32 32" style="width:32px;height:32px"><rect width="32" height="32" rx="8" fill="#0071e3"/><text x="16" y="22" text-anchor="middle" fill="white" font-size="14" font-weight="700">盾</text></svg>
+      <div><h2>宙斯盾</h2><span>管理后台</span></div>
+    </div>
+    <nav class="admin-sidebar-nav">
+      <a href="index.html" class="active"><span class="nav-icon">📊</span> 仪表盘</a>
+      <a href="orders.html"><span class="nav-icon">📋</span> 订单管理</a>
+      <a href="users.html"><span class="nav-icon">🏢</span> 俱乐部管理</a>
+      <a href="reports.html"><span class="nav-icon">📄</span> 检测报告</a>
+    </nav>
+    <div class="admin-sidebar-footer">
+      <a href="../index.html">← 返回前台</a>
+      <a href="#" onclick="doLogout()" style="margin-top:8px;color:#ff3b30">退出登录</a>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="admin-main">
+    <div class="admin-topbar">
+      <div style="display:flex;align-items:center;gap:12px">
+        <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+        <h3>仪表盘</h3>
+      </div>
+      <div class="admin-topbar-right">
+        <span>管理员</span>
+        <div class="user-avatar">管</div>
+      </div>
+    </div>
+    <div class="admin-content">
+      <!-- Stats Cards -->
+      <div class="stats-grid" id="dashStats"></div>
+
+      <!-- Chart + Status -->
+      <div class="dash-grid">
+        <div class="dash-card fade-up">
+          <h4>📈 近7天订单趋势</h4>
+          <div id="dashChart"></div>
+        </div>
+        <div class="dash-card fade-up">
+          <h4>📊 订单状态分布</h4>
+          <div id="dashStatus"></div>
+        </div>
+      </div>
+
+      <!-- Recent Orders -->
+      <div class="dash-card fade-up">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+          <h4 style="margin-bottom:0">📋 最近订单</h4>
+          <a href="orders.html" class="btn btn-outline btn-sm">查看全部</a>
+        </div>
+        <div class="table-wrap" id="dashRecentOrders"></div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="toast" id="adminToast"></div>
+<script src="../js/admin.js"></script>
+</body>
+</html>

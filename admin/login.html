@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>管理后台登录 — 宙斯盾反作弊</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230071e3'/><text x='16' y='22' text-anchor='middle' fill='white' font-size='18' font-weight='700'>盾</text></svg>"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<link rel="stylesheet" href="../css/admin.css"/>
+</head>
+<body class="login-page">
+<div class="login-card">
+  <div class="logo">
+    <svg viewBox="0 0 32 32" style="width:36px;height:36px"><rect width="32" height="32" rx="8" fill="#0071e3"/><text x="16" y="22" text-anchor="middle" fill="white" font-size="16" font-weight="700">盾</text></svg>
+    <span class="logo-text">宙斯盾<span style="color:#86868b;font-weight:400">反作弊</span></span>
+  </div>
+  <h2>管理后台</h2>
+  <p class="subtitle">请输入管理员账号登录</p>
+  <div class="field"><label>用户名</label><input type="text" id="username" placeholder="请输入用户名" autocomplete="off"/></div>
+  <div class="field"><label>密码</label><input type="password" id="password" placeholder="请输入密码" onkeydown="if(event.key==='Enter')doLogin()"/></div>
+  <div class="error-msg" id="loginError"></div>
+  <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px" onclick="doLogin()">登录</button>
+  <p style="font-size:11px;color:#86868b;margin-top:16px">演示账号：admin / admin123</p>
+  <a href="../index.html" style="font-size:12px;color:#86868b;display:block;margin-top:12px">← 返回首页</a>
+</div>
+<script src="../js/admin.js"></script>
+</body>
+</html>
